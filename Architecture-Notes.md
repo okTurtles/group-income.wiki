@@ -30,6 +30,13 @@ Although Browserify seems to have [some advantages as far as Node compatibility 
 
 EDIT: However, Webpack is turning out to be a real PITA for using with multiple `.html` files, so we might go with browserify after all. [This article explains the general problem.](https://caurea.org/2015/09/16/webpack-is-not-a-static-site-generator.html)
 
+#### Why we went with browserify
+
+- webpack discourages use of grunt, pushes itself as "all-in-one system" but doesn't deliver as nicely as grunt+browserify
+- backwards .html support: https://caurea.org/2015/09/16/webpack-is-not-a-static-site-generator.html
+- browserify allows simple use of `require`: https://mattdesl.svbtle.com/browserify-vs-webpack
+- see also: https://github.com/vuejs/vuejs.org/issues/252
+
 **To explore**
 
 - [browserify handbook](https://github.com/substack/browserify-handbook) (plus [mole](https://caurea.org/2015/09/16/webpack-is-not-a-static-site-generator.html))
