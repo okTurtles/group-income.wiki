@@ -1,5 +1,15 @@
 ## Front End
 
+#### Folder structure
+
+We're placing the actual "Group Income (Simple Edition)" app under `frontend/simple/`. This is where the real work is taking place.
+
+The stuff in `frontend/` (above `frontend/simple/`), is mostly ignored for now, and it could be anything really. It should be considered a "totally separate website/project" that represents the main homepage of `groupincome.org` (a [separate github repo altogether](https://github.com/okTurtles/groupincome.org), and currently they do not match).
+
+For now, the browserify/webpack stuff is applied only to what's in `frontend/simple/`, and the stuff in there *should not* use nginx SSI (server-side includes). Instead it should use EJS's `<%- include %>` syntax to include things like headers/footers.
+
+#### Dev stuff
+
 Written in JavaScript ES7 (for `async`/`await`; no callbacks!), converted with [Babel](https://babeljs.io/).
 
 Uses [Vue.js](http://vuejs.org/) ~~and (possibly) [Cycle.js](http://cycle.js.org/) frameworks.~~
