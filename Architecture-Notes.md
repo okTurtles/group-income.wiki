@@ -97,3 +97,4 @@ Sharing resources across app + .html files:
 - [Flexbox + Vue](https://github.com/ericmcdaniel/vue-panel)
 - [Bulma!](http://bulma.io/) - Lightweight modern CSS framework that uses Flexbox (great alt. to bootstrap!)
 - [Flexbox is entirely logical (almost)](https://paulrobertlloyd.com/2016/03/logical_flexbox)
+- [`react-fatigue-dev` by @tj](https://github.com/tj/react-fatigue-dev)
