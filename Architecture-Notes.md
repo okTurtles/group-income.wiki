@@ -93,6 +93,7 @@ Sharing resources across app + .html files:
 
 #### Misc. Useful Things
 
+- [Flexboxfroggy! - Fastest way to learn Flexbox!](http://flexboxfroggy.com)
 - [What IS Flexbox?](http://spaceninja.com/2015/08/24/what-is-flexbox/)
 - [Flexbox](http://tympanus.net/codrops/css_reference/flexbox/) (moar [flexbox](https://philipwalton.github.io/solved-by-flexbox/))
 - [Flexbox + Vue](https://github.com/ericmcdaniel/vue-panel)
