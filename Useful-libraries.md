@@ -14,5 +14,5 @@ Documentation
 Libraries
 
 - [jQuery.transit CSS3 animations](https://github.com/rstacruz/jquery.transit)
-- [Velocity](http://julian.com/research/velocity/)
-- [vue-animate](https://github.com/daneden/animate.css)
+- [Velocity](http://julian.com/research/velocity/) ([34kb minified .js file](https://github.com/julianshapiro/velocity/blob/master/velocity.min.js)) — Doesn't require jQuery!
+- [vue-animate](https://github.com/daneden/animate.css) ([36kb minified .css file](https://github.com/haydenbbickerton/vue-animate/blob/master/dist/vue-animate.min.css)) — `.less` based files, can cherry-pick
