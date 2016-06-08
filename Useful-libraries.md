@@ -13,6 +13,6 @@ Documentation
 
 Libraries
 
-- [Velocity](http://julian.com/research/velocity/) ([**34kb** minified .js file](https://github.com/julianshapiro/velocity/blob/master/velocity.min.js)) — Doesn't require jQuery!
+- [Velocity](http://julian.com/research/velocity/) ([**34kb** minified .js file](https://github.com/julianshapiro/velocity/blob/master/velocity.min.js)) — Doesn't require jQuery! — [Uses CSS3 hardware acceleration on mobile](http://julian.com/research/velocity/#mobileHA)
 - [vue-animate](https://github.com/daneden/animate.css) ([**36kb** minified .css file](https://github.com/haydenbbickerton/vue-animate/blob/master/dist/vue-animate.min.css)) — `.less` based files, can cherry-pick
 - [jQuery.transit CSS3 animations](https://github.com/rstacruz/jquery.transit) — requires jQuery
