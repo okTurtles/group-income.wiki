@@ -1,5 +1,14 @@
 ## Front End
 
+See: **[Getting started frontend documentation](https://github.com/okTurtles/group-income-simple/blob/master/docs/Getting-Started-frontend.md)**
+
+#### CSS related
+
+- https://github.com/j5bot/bulma-attribute-selectors
+- See also very bottom of this page for Flexbox related stuff
+
+## Outdated (but potentially still useful) stuff follows:
+
 #### Folder structure
 
 We're placing the actual "Group Income (Simple Edition)" app under `frontend/simple/`. This is where the real work is taking place.
