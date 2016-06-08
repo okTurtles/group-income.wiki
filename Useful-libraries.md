@@ -1,0 +1,3 @@
+- [vue-progressbar](https://github.com/hilongjw/vue-progressbar) page loading progress bar
+- [vue-keep-scroll](https://github.com/mark-hahn/vue-keep-scroll) remember page scroll positions
+- [vue-paginate](https://github.com/TahaSh/vue-paginate) "paginates" links... although almost looks like a navbar thing
