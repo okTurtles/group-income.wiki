@@ -5,6 +5,10 @@
 - [vue-paginate](https://github.com/TahaSh/vue-paginate) "paginates" links... although almost looks like a navbar thing
 - [grunt-vueify](https://github.com/SkewedAspect/grunt-vueify) useful when creating Electron applications (avoiding browserify)
 
+### Data / Logic
+
+- [Results](https://github.com/uniphil/results) - see [this blog post on ADTs](http://blog.jenkster.com/2016/06/functional-mumbo-jumbo-adts.html)
+
 ### Animations
 
 Documentation
