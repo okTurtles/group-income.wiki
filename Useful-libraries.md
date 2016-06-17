@@ -4,6 +4,7 @@
 - [vue-keep-scroll](https://github.com/mark-hahn/vue-keep-scroll) remember page scroll positions, however, seems unnecessary given [`saveScrollPosition`](http://router.vuejs.org/en/options.html)?
 - [vue-paginate](https://github.com/TahaSh/vue-paginate) "paginates" links... although almost looks like a navbar thing
 - [grunt-vueify](https://github.com/SkewedAspect/grunt-vueify) useful when creating Electron applications (avoiding browserify)
+- [vue-admin](https://github.com/fundon/vue-admin)
 
 ### Data / Logic
 
