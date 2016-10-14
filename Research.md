@@ -1,6 +1,6 @@
 ## Elm
 
-Related to #99.
+Related to [#99](https://github.com/okTurtles/group-income-simple/issues/99).
 
 - [Introducing Elm to a JS Web App](http://tech.noredink.com/post/126978281075/walkthrough-introducing-elm-to-a-js-web-app)
 - [Building a Live-Validated Signup Form in Elm](http://tech.noredink.com/post/129641182738/building-a-live-validated-signup-form-in-elm)
