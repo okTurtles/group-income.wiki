@@ -18,3 +18,11 @@ From: https://jakearchibald.com/2014/using-serviceworker-today/
 And:
 
 > With the ServiceWorker, we get to first-render over a second faster, and our first render includes images, which takes 16 seconds without ServiceWorker. They're cached images of course, but ServiceWorker allows us to present a fully-rendered view while we go to the network for latest content.
+
+## Documentation?
+
+If our documentation for devs starts getting unwieldy, take a look at some of the doc gen stuff out there:
+
+- Gitbook: http://vuex.vuejs.org/en/intro.html
+- Read the Docs: http://solidity.readthedocs.io/en/latest/
+- TrustOSS: https://github.com/trustoss
