@@ -1,3 +1,22 @@
+## Elm
+
+Related to #99.
+
+- [Introducing Elm to a JS Web App](http://tech.noredink.com/post/126978281075/walkthrough-introducing-elm-to-a-js-web-app)
+- [Building a Live-Validated Signup Form in Elm](http://tech.noredink.com/post/129641182738/building-a-live-validated-signup-form-in-elm)
+- [Farewell to FRP](http://elm-lang.org/blog/farewell-to-frp)
+
+Also:
+
+- See Concurrency in [Advanced Topics](http://elm-lang.org/docs/advanced-topics)
+- [JavaScript Iterop](http://guide.elm-lang.org/interop/javascript.html)
+- [JSON](https://www.reddit.com/r/elm/comments/4nsany/stupid_question_why_is_it_not_possible_to/), [JSON](http://folkertdev.nl/blog/elm-messy-json-value)
+- [Child/parent component comms](http://folkertdev.nl/blog/elm-child-parent-communication)
+- [HTML/templates/vue](https://www.reddit.com/r/elm/comments/4oag03/question_making_elm_friendly_for_designers_ala/)
+- [brain hack](https://www.reddit.com/r/elm/comments/4ngy4s/small_brain_hack_to_help_grok_elm_syntax/)
+- [ADTs](http://blog.jenkster.com/2016/06/functional-mumbo-jumbo-adts.html)
+- https://www.reddit.com/r/elm/comments/4o79vj/what_does_the_syntax_mean_in_an_update_function/
+
 ## Review Twitter's switch back to server-side architecture
 
 https://news.ycombinator.com/item?id=4040929
