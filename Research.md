@@ -1,3 +1,7 @@
+## Review Twitter's switch back to server-side architecture
+
+https://news.ycombinator.com/item?id=4040929
+
 ## Service Workers?
 
 Useful for offline web apps.
