@@ -1,3 +1,3 @@
-Welcome to the group-income-simple wiki!
+This wiki is outdated but still contains some useful stuff.
 
-See the other pages in our wiki for useful stuff!
+Group Income has another wiki on our Gitlab that is more up-to-date and maintained by long-term contributors.
