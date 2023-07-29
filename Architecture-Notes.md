@@ -109,8 +109,3 @@ Sharing resources across app + .html files:
 - [Bulma!](http://bulma.io/) - Lightweight modern CSS framework that uses Flexbox (great alt. to bootstrap!)
 - [Flexbox is entirely logical (almost)](https://paulrobertlloyd.com/2016/03/logical_flexbox)
 - [`react-fatigue-dev` by @tj](https://github.com/tj/react-fatigue-dev)
-
-### Image storage hack
-
-![federation-wiki](https://github.com/okTurtles/group-income/assets/138706/b5d98a05-aafe-47e0-8915-ec629e9a3063)
-
