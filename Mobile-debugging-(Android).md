@@ -1,3 +1,12 @@
+# Android Debugging
+
+The conversation below may be helpful in obtaining the console logs from a phone.
+
+After reading the the conversation please also be aware of these tips:
+
+- Append `?debug=true` when loading the page URL to get more logs
+- If no devices are shown in brave://inspect/#devices even after following all of the tips below, try opening a different Chromium browser. E.g. on GrapheneOS there is a browser called Vanadium, and that seems to sometimes wake up Brave (on Desktop) to take notice of the new tabs you have open on the device (even the ones on Brave on the phone).
+
 ### User
 
 I have an Android phone and macOS and the Brave web browser (Chromium). How do I extract the console logs from the phone in order to debug a web page? I want to see these logs on my mac.
